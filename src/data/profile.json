@@ -1,95 +1,74 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Vinh Nien Nguyen - Software Development Student",
+    "description": "I'm a DMIT student at NAIT, passionate about technology and problem-solving. I can solve a Rubik's cube in record time and love exploring new tech innovations.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "Vinh Nien Nguyen"
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Vinh Nien Nguyen",
+    "jobTitle": "Software Development Student",
+    "worksFor": "NAIT",
+    "location": "Edmonton, AB",
+    "countryCode": "CA",
+    "nationality": "Canadian",
+    "publisherName": "Vinh Nien Nguyen",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/Vinh-Nien-Nguyen"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Vinh Nien Nguyen",
+    "summary": "a software development student at NAIT, passionate about technology, problem-solving, and solving Rubik's cubes fast",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
-        "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://github.com/Vinh-Nien-Nguyen"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "https://ko-fi.com/",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
       "imageAlt": "Buy Me a Coffee at ko-fi.com"
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "photo of Vinh Nien Nguyen"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
+    "intro": "Hi, I'm Vinh Nien, a software development student at NAIT in Edmonton, AB.",
     "toolsIntro": "My primary tools of choice includes:",
     "tools": [
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Next.js",
+      "Node.js",
+      "Python",
+      "Git"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Beyond coding, I love solving Rubik's cubes quickly and exploring the latest in technology. I'm always excited to learn new things and take on challenging projects.",
+    "approach": "I believe in continuous learning and problem-solving. I tackle each project with curiosity and a desire to build efficient, user-friendly solutions."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "niencang9@gmail.com",
+    "location": "Edmonton, AB",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://github.com/Vinh-Nien-Nguyen"
       }
     ]
   },
@@ -101,15 +80,9 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Studying Software Development at NAIT"
   },
   "sections": {
-    "schoolAssignment": {
-      "title": "DMIT-2008 Theory 2",
-      "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
-      "target": "_blank",
-      "placeholder": "Final Graduating Class"
-    },
     "comingSoon": {
       "title": "Coming Soon",
       "message": "This area is reserved for a new component that is currently being designed.",
