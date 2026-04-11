@@ -3,23 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "npm run unocss:build",
-    "dev": "concurrently \"npm run unocss:watch\" \"next dev\"",
-    "prebuild": "npm run unocss:build",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "unocss:build": "unocss \"src/**/*.{js,jsx,ts,tsx}\" --config unocss.config.js -o src/styles/unocss.css",
-    "unocss:watch": "unocss \"src/**/*.{js,jsx,ts,tsx}\" --config unocss.config.js -w -o src/styles/unocss.css"
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "@unocss/cli": "^66.6.8",
-    "@unocss/postcss": "^66.6.8",
-    "@unocss/preset-uno": "^66.6.8",
-    "@unocss/reset": "^66.6.8",
-    "@unocss/webpack": "^66.6.8",
+    "@unocss/cli": "66.6.2",
+    "@unocss/postcss": "66.6.2",
+    "@unocss/preset-uno": "66.6.2",
+    "@unocss/reset": "66.6.2",
+    "@unocss/webpack": "66.6.2",
+    "unocss": "66.6.2",
     "dayjs": "1.11.19",
     "next": "16.1.6",
     "react": "19.2.3",
@@ -35,7 +32,6 @@
     "eslint-config-next": "16.1.6",
     "jsdom": "^27.0.1",
     "msw": "^2.13.2",
-    "unocss": "^66.6.2",
     "vitest": "^3.2.4"
   }
 }
