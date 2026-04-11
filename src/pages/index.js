@@ -1,16 +1,25 @@
 import Layout from "@/components/Layout";
-import { useEffect } from "react";
-import Card from "../components/Card";
-import IntroCard from "../components/IntroCard";
-import ContactsCard from "../components/ContactsCard";
-import TimeZone from "../components/TimeZoneCard";
-import AboutMe from "../components/AboutMe";
-import Now from "../components/Now";
-import ContentPlaceholder from "../components/ContentPlaceholder";
 import profileData from "@/data/profile.json";
+import { getWeatherForProfile } from "@/lib/weather";
+import { useEffect } from "react";
+import AboutMe from "../components/AboutMe";
+import Card from "../components/Card";
+import ContactsCard from "../components/ContactsCard";
+import IntroCard from "../components/IntroCard";
+import Now from "../components/Now";
+import TimeZone from "../components/TimeZoneCard";
+import WeatherCard from "../components/WeatherCard";
 // import Globe from "../components/Globe";
 
-export default function Home() {
+export async function getServerSideProps() {
+  const weather = await getWeatherForProfile(
+    profileData,
+    process.env.OPENWEATHER_API_KEY
+  );
+  return { props: { weather } };
+}
+
+export default function Home({ weather }) {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
@@ -76,26 +85,7 @@ export default function Home() {
         <ContactsCard contacts={profileData.contacts} />
         <TimeZone timeZone={profileData.timeZone} />
         <Now nowInfo={profileData.now} />
-        <Card
-          colorText="text-neutral-100"
-          colSpan="md:col-span-1"
-          href={profileData.sections.schoolAssignment.href}
-          rowSpan="md:row-span-1"
-          target={profileData.sections.schoolAssignment.target}
-          title={profileData.sections.schoolAssignment.title}
-        >
-          <div className="flex h-full items-center justify-center rounded bg-darkslate-400/30 p-2">
-            {/* <Globe client:load /> */}
-            <p className="text-xs font-light text-neutral-200">
-              {profileData.sections.schoolAssignment.placeholder}
-            </p>
-          </div>
-        </Card>
-        <ContentPlaceholder
-          title={profileData.sections.comingSoon.title}
-          message={profileData.sections.comingSoon.message}
-          cta={profileData.sections.comingSoon.cta}
-        />
+        <WeatherCard weather={weather} />
         <Card colSpan="md:col-span-1" rowSpan="md:row-span-1">
           <div className="relative min-h-[44px] overflow-hidden">
             <footer className="absolute inset-0 text-xs opacity-100 translate-y-0 transition-all duration-300 ease-out group-hover:-translate-y-3 group-hover:opacity-0 group-focus-within:-translate-y-3 group-focus-within:opacity-0">
