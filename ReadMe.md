@@ -3,7 +3,7 @@
 > Student Name: Vinh Nien Nguyen
 > GitHub Username: Vinh-Nien-Nguyen
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./docs/images/vinh-nien-nguyen-screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
